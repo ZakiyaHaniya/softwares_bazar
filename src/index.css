@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* ... your existing theme ... */
+  --color-primary: #00C2FF;
+  --color-secondary: #8BC53F;
+  --color-dark: #000000;
+}
+
+html, body {
+  overflow-x: hidden; /* Kills the side white space */
+  width: 100%;
+  position: relative;
+}
+
+/* Ensure headings wrap properly on small screens */
+h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* For the specific Hero text issue, add this utility class if needed */
+.hero-text-responsive {
+  font-size: clamp(2rem, 5vw, 4rem); /* Responsive scaling */
+  line-height: 1.1;
+}
